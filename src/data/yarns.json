@@ -1,0 +1,16 @@
+{
+  "warp": [
+    {"size": "20s", "cost": 250},
+    {"size": "30s", "cost": 300},
+    {"size": "40s", "cost": 350},
+    {"size": "40d", "cost": 450},
+    {"size": "80s", "cost": 400}
+  ],
+  "weft": [
+    {"size": "20s", "cost": 250},
+    {"size": "30s", "cost": 300},
+    {"size": "40s", "cost": 350},
+    {"size": "40d", "cost": 450},
+    {"size": "80s", "cost": 400}
+  ]
+}

@@ -1,0 +1,5 @@
+[
+  {"id": 1, "name": "Polybag", "cost": 5},
+  {"id": 2, "name": "Label", "cost": 2},
+  {"id": 3, "name": "Carton", "cost": 8}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": 1, "name": "Dyeing", "cost": 150},
+  {"id": 2, "name": "Reactive Printing", "cost": 120},
+  {"id": 3, "name": "Pigment", "cost": 100},
+  {"id": 4, "name": "Finishing", "cost": 80}
+]

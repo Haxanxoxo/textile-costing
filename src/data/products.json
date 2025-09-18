@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Bedsheets", "cost": 70},
+  {"id": 2, "name": "Bedspreads", "cost": 60},
+  {"id": 3, "name": "Comforters", "cost": 700},
+  {"id": 4, "name": "Duvets & Duvet Covers", "cost": 600},
+  {"id": 5, "name": "Pillow Cases", "cost": 50}
+]
